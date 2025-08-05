@@ -1,13 +1,26 @@
-2025-08-05 17:11:19 : Preliminares concluídas. Iniciando o processo ETL
-2025-08-05 17:11:19 : Extração de dados iniciada
-2025-08-05 17:11:21 : Extração de dados concluída
-2025-08-05 17:11:21 : Transformação de dados iniciada
-2025-08-05 17:11:21 : Transformação de dados concluída
-2025-08-05 17:11:21 : Salvando dados em CSV
-2025-08-05 17:11:21 : Dados salvos em CSV com sucesso
-2025-08-05 17:11:21 : Conexão SQL iniciada
-2025-08-05 17:11:21 : Carregando dados para o banco de dados
-2025-08-05 17:11:21 : Dados carregados no banco de dados com sucesso
-2025-08-05 17:11:21 : Executando consultas
-2025-08-05 17:11:21 : Conexão com o Servidor fechada
-2025-08-05 17:11:21 : Processo Completo
+2025-08-05 17:51:03 : Preliminares concluídas. Iniciando o processo ETL
+2025-08-05 17:51:03 : Extração de dados iniciada
+2025-08-05 17:51:04 : Extração de dados concluída
+2025-08-05 17:51:04 : Transformação de dados iniciada
+2025-08-05 17:51:04 : Transformação de dados concluída
+2025-08-05 17:51:04 : Salvando dados em CSV
+2025-08-05 17:51:04 : Dados salvos em CSV com sucesso
+2025-08-05 17:51:04 : Conexão SQL iniciada
+2025-08-05 17:51:04 : Carregando dados para o banco de dados
+2025-08-05 17:51:04 : Dados carregados no banco de dados com sucesso
+2025-08-05 17:51:04 : Executando consultas
+2025-08-05 17:51:04 : Conexão com o Servidor fechada
+2025-08-05 17:51:04 : Processo Completo
+2025-08-05 17:52:42 : Preliminares concluídas. Iniciando o processo ETL
+2025-08-05 17:52:42 : Extração de dados iniciada
+2025-08-05 17:52:44 : Extração de dados concluída
+2025-08-05 17:52:44 : Transformação de dados iniciada
+2025-08-05 17:52:44 : Transformação de dados concluída
+2025-08-05 17:52:44 : Salvando dados em CSV
+2025-08-05 17:52:44 : Dados salvos em CSV com sucesso
+2025-08-05 17:52:44 : Conexão SQL iniciada
+2025-08-05 17:52:44 : Carregando dados para o banco de dados
+2025-08-05 17:52:44 : Dados carregados no banco de dados com sucesso
+2025-08-05 17:52:44 : Executando consultas
+2025-08-05 17:52:45 : Conexão com o Servidor fechada
+2025-08-05 17:52:45 : Processo Completo
